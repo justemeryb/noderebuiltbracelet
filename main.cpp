@@ -31,16 +31,31 @@ void count_zeros() {
     (void)zeros;
 }
 
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int gentle_cove();
-extern "C" void bright_grove();
-extern "C" void serene_harbor();
+extern "C" void subtle_maple();
+extern "C" void vivid_delta();
 
 int main() {
     bit_flip();
     digit_product();
     integer_power();
     count_zeros();
-    bright_grove();
-    serene_harbor();
+    reverse_text();
+    sum_squares();
+    subtle_maple();
+    vivid_delta();
     return gentle_cove();
 }
