@@ -17,13 +17,6 @@ void digit_product() {
     (void)product;
 }
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -38,24 +31,18 @@ void reverse_text() {
     (void)rev;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 extern "C" int gentle_cove();
-extern "C" void subtle_maple();
-extern "C" void vivid_delta();
+extern "C" void silver_haven();
+extern "C" void cedar_meadow();
+extern "C" void vivid_canyon();
 
 int main() {
     bit_flip();
     digit_product();
-    integer_power();
     count_zeros();
     reverse_text();
-    sum_squares();
-    subtle_maple();
-    vivid_delta();
+    silver_haven();
+    cedar_meadow();
+    vivid_canyon();
     return gentle_cove();
 }
